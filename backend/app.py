@@ -188,5 +188,5 @@ def subscribe():
         ), 500
 
 
-# Create database tables when the backend starts
+                                                
 init_db()

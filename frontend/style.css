@@ -140,7 +140,7 @@ nav ul li {
       width: 31%;
       padding: 25px;
       border: 1px solid #eee;
-      /* box-shadow: 0 3px 12px #ddd; */
+      
       text-align: left;
       transition: .3s
   }
